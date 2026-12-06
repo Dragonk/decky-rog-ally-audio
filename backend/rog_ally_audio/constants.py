@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-PLUGIN_VERSION = "0.1.12"
+PLUGIN_VERSION = "0.1.13"
 APP_ID = "com.github.wwmm.easyeffects"
 
 MODES = ("auto", "balanced", "cinema", "loud", "bypass")

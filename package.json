@@ -1,6 +1,6 @@
 {
   "name": "rog-ally-audio-decky",
-  "version": "0.1.12",
+  "version": "0.1.13",
   "description": "Decky Loader audio profiles and EasyEffects runtime for ASUS ROG Xbox Ally X",
   "type": "module",
   "scripts": {
@@ -12,8 +12,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Dragonk/rog-xbox-ally-x-steamos.git",
-    "directory": "legacy-easyeffects"
+    "url": "git+https://github.com/Dragonk/decky-rog-ally-audio.git"
   },
   "keywords": [
     "decky",
@@ -26,9 +25,9 @@
   "author": "Kamil Maciąg",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/Dragonk/rog-xbox-ally-x-steamos/issues"
+    "url": "https://github.com/Dragonk/decky-rog-ally-audio/issues"
   },
-  "homepage": "https://github.com/Dragonk/rog-xbox-ally-x-steamos/tree/main/legacy-easyeffects#readme",
+  "homepage": "https://github.com/Dragonk/decky-rog-ally-audio#readme",
   "devDependencies": {
     "@decky/rollup": "1.0.2",
     "@decky/ui": "4.11.0",

@@ -5,7 +5,7 @@
 > audio application to the path, duplicates volume handling and requires EasyEffects to be
 > running for the tuning to apply.
 >
-> **Use [`../dsp-lite/`](../dsp-lite/README.md) instead.** It runs the same official Dolby
+> **Use [Ally Audio](https://github.com/Dragonk/decky-ally-audio) instead.** It runs the same official Dolby
 > tuning on native PipeWire with no EasyEffects, keeps the volume keys acting after the
 > DSP, adds microphone enhancement and ships a single Plasma tray applet.
 >
@@ -27,8 +27,8 @@
 ## Installing the legacy variant (not recommended)
 
 1. Install EasyEffects as a Flatpak: `flatpak install flathub com.github.wwmm.easyeffects`
-2. Run `install-ROG-Ally-Audio-0.1.12-auto-kde-tray.sh` from this directory.
-3. Keep `dsp-lite` disabled while using it — two DSPs in one path invalidates any listening
+2. Run `install-ROG-Ally-Audio-0.1.13-auto-kde-tray.sh` from this directory.
+3. Keep Ally Audio disabled while using it — two DSPs in one path invalidates any listening
    test and will sound wrong.
 
 To remove it later: disable the plugin in Decky Loader, then

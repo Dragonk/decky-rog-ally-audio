@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.1.13
+
+- Move the legacy EasyEffects plugin into the dedicated
+  `Dragonk/decky-rog-ally-audio` repository.
+- `package.json` now declares that repository, so DeckyHub can verify the
+  installed copy and offer updates.
+- Refresh the installer and its embedded plugin archive.
+- No runtime or audio behaviour changes.
+
 ## 0.1.12
 
 - Metadata-only release: the plugin now declares its canonical monorepo

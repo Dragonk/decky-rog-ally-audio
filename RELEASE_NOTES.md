@@ -1,18 +1,15 @@
-# ROG Ally Audio 0.1.12
+# ROG Ally Audio 0.1.13
 
-Metadata-only release. The audio runtime and the plugin behaviour are unchanged
-from 0.1.11.
+Maintenance release. The EasyEffects runtime and the plugin behaviour are
+unchanged from 0.1.12.
 
-- `package.json` inside the release ZIP now declares the canonical repository:
-  `Dragonk/rog-xbox-ally-x-steamos`, directory `legacy-easyeffects`.
-  DeckyHub matches an installed plugin by this field, so a copy installed from
-  this release is recognised and can be updated.
-- The plugin thumbnail now points at the monorepo, and the asset is included
-  again after the tree split.
-- Install this release over 0.1.11 to replace the old repository declaration in
-  the installed copy.
+- The legacy plugin now lives in its own repository:
+  `Dragonk/decky-rog-ally-audio`.
+- `package.json` inside the release ZIP declares that repository, so DeckyHub
+  can match an installed copy and offer updates.
+- The installer and its embedded plugin archive are refreshed.
 
-This directory is still the legacy EasyEffects variant. New setups should use
-`dsp-lite` instead.
+This is still the legacy EasyEffects variant. New setups should use
+[Ally Audio](https://github.com/Dragonk/decky-ally-audio) instead.
 
 Target hardware remains ASUS ROG Xbox Ally X RC73XA.
