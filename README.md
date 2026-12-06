@@ -26,10 +26,16 @@
 
 ## Installing the legacy variant (not recommended)
 
-1. Install EasyEffects as a Flatpak: `flatpak install flathub com.github.wwmm.easyeffects`
-2. Run `install-ROG-Ally-Audio-0.1.13-auto-kde-tray.sh` from this directory.
+1. Install the **ROG Ally Audio** plugin from Decky Loader (release ZIP or **Install Plugin
+   from URL**).
+2. Open it in the Quick Access Menu. If EasyEffects is missing, the Setup panel offers
+   **Install EasyEffects and configure**. The plugin installs the user Flatpak, the Gaming
+   Mode/KDE runtime and the session handoff itself — no terminal is required.
 3. Keep Ally Audio disabled while using it — two DSPs in one path invalidates any listening
    test and will sound wrong.
+
+The old one-shot `install-ROG-Ally-Audio-0.1.13-auto-kde-tray.sh` remains as a manual
+fallback for CLI-only setups.
 
 To remove it later: disable the plugin in Decky Loader, then
 `systemctl --user disable --now decky-rog-ally-audio-*`.
